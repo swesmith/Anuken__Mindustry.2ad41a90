@@ -601,7 +601,7 @@ public class UnitType extends UnlockableContent implements Senseable{
                 last = next;
             }
         }
-        return out;
+        return null;
     }
 
     public Unit spawn(Team team, float x, float y, float rotation){
