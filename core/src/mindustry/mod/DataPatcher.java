@@ -414,7 +414,7 @@ public class DataPatcher{
                         return;
                     }
 
-                    if(modify) modifiedField(object, field, getter.get());
+                    if(!modify) modifiedField(object, field, getter.get());
 
                     //HACK: listen for creation of objects once
                     parser.listeners.add((type, jsonData, result) -> created(result, object));
