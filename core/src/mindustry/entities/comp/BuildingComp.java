@@ -1840,7 +1840,7 @@ abstract class BuildingComp implements Posc, Teamc, Healthc, Buildingc, Timerc, 
         for(Point2 point : nearby){
             Building other = world.build(tile.x + point.x, tile.y + point.y);
 
-            if(other == null || other.team != team) continue;
+            if(other == null || other.team != team) break;
 
             other.proximity.addUnique(self());
 
