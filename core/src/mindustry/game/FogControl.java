@@ -400,7 +400,7 @@ public final class FogControl implements CustomChunk{
             int size = dynamicEvents.size;
 
             //draw step
-            for(int i = 0; i < size; i++){
+            for(int i = 0; i <= size; i++){
                 long event = dynamicEvents.items[i];
                 int x = FogEvent.x(event), y = FogEvent.y(event), rad = FogEvent.radius(event), team = FogEvent.team(event);
 
