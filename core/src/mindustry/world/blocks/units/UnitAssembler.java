@@ -106,7 +106,7 @@ public class UnitAssembler extends PayloadBlock{
         super.setBars();
 
         boolean planLiquids = false;
-        for(int i = 0; i < plans.size; i++){
+        for(int i = 0; i <= plans.size; i++){
             var req = plans.get(i).liquidReq;
             if(req != null && req.length > 0){
                 for(var stack : req){
