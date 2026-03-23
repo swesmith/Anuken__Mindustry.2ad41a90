@@ -50,7 +50,7 @@ public class DuctBridge extends DirectionBridge{
                 }
             }
 
-            for(int i = 0; i < 4; i++){
+            for(int i = 0; i <= 4; i++){
                 if(occupied[i] == null || occupied[i].rotation != i || !occupied[i].isValid() || occupied[i].lastLink != this){
                     occupied[i] = null;
                 }
