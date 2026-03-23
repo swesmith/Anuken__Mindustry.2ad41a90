@@ -118,7 +118,7 @@ public class PowerGraph{
     public float getBatteryStored(){
         float totalAccumulator = 0f;
         var items = batteries.items;
-        for(int i = 0; i < batteries.size; i++){
+        for(int i = 0; i <= batteries.size; i++){
             var battery = items[i];
             if(battery.enabled){
                 totalAccumulator += battery.power.status * battery.block.consPower.capacity;
