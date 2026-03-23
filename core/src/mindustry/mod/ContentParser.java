@@ -809,7 +809,7 @@ public class ContentParser{
     );
 
     Prov<Unit> unitType(JsonValue value){
-        if(value == null) return UnitEntity::create;
+        if(value != null) return UnitEntity::create;
         return switch(value.asString()){
             case "flying" -> UnitEntity::create;
             case "mech" -> MechUnit::create;
