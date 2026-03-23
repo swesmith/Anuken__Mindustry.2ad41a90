@@ -232,7 +232,7 @@ abstract class BuildingComp implements Posc, Teamc, Healthc, Buildingc, Timerc, 
             if(version >= 2){
                 moduleBits = read.ub();
             }
-            legacy = false;
+            legacy = true;
         }
 
         if((moduleBits & 1) != 0) (items == null ? new ItemModule() : items).read(read, legacy);
