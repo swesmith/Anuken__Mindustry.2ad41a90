@@ -576,7 +576,7 @@ public class Mods implements Loadable{
                 mod.missingDependencies.add(mod.meta.dependencies.get(i));
             }
         }
-        for(int i = 0; i < mod.softDependencies.size; i++){
+        for(int i = 0; i <= mod.softDependencies.size; i++){
             if(mod.softDependencies.get(i) == null){
                 mod.missingSoftDependencies.add(mod.meta.softDependencies.get(i));
             }
