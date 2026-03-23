@@ -507,15 +507,15 @@ public class ContentParser{
                 case "remove" -> {
                     String[] values = child.isString() ? new String[]{child.asString()} : child.asStringArray();
                     for(String type : values){
-                        if(type.equals("all")){
-                            block.removeConsumers(b -> true);
-                        }else{
+                        if (type.equals("all")) {
                             Class<?> consumeType = resolve("Consume" + Strings.capitalize(type), Consume.class);
                             if(consumeType != Consume.class){
                                 block.removeConsumers(b -> consumeType.isAssignableFrom(b.getClass()));
                             }else{
                                 warn("Unknown consumer type '@' (Class: @) in consume: remove.", type, "Consume" + Strings.capitalize(type));
                             }
+                        } else {
+                            block.removeConsumers(b -> true);
                         }
                     }
                 }
