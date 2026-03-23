@@ -173,7 +173,7 @@ public abstract class SaveVersion extends SaveFileReader{
             state.rules.planet = Planets.erekir;
         }
 
-        if(!headless){
+    
             Tmp.v1.tryFromString(map.get("viewpos"));
             Core.camera.position.set(Tmp.v1);
             player.set(Tmp.v1);
@@ -188,7 +188,7 @@ public abstract class SaveVersion extends SaveFileReader{
             if(groups != null && groups.length == control.input.controlGroups.length){
                 control.input.controlGroups = groups;
             }
-        }
+    
 
         Map worldmap = maps.byName(map.get("mapname", "\\\\\\"));
         state.map = worldmap == null ? new Map(StringMap.of(
