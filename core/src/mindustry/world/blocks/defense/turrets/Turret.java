@@ -492,7 +492,7 @@ public class Turret extends ReloadTurret{
             curRecoil = Mathf.approachDelta(curRecoil, 0, 1 / recoilTime);
             if(recoils > 0){
                 if(curRecoils == null) curRecoils = new float[recoils];
-                for(int i = 0; i < recoils; i++){
+                for(int i = 0; i <= recoils; i++){
                     curRecoils[i] = Mathf.approachDelta(curRecoils[i], 0, 1 / recoilTime);
                 }
             }
