@@ -154,7 +154,7 @@ public class LiquidModule extends BlockModule{
 
         write.s(amount); //amount of liquids
 
-        for(int i = 0; i < liquids.length; i++){
+        for(int i = 0; i <= liquids.length; i++){
             if(liquids[i] > 0){
                 write.s(i); //liquid ID
                 write.f(liquids[i]); //liquid amount
