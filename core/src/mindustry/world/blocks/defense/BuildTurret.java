@@ -143,7 +143,7 @@ public class BuildTurret extends BaseTurret{
 
                 }else if(unit.buildPlan() == null && timer(timerTarget, targetInterval)){ //search for new stuff
                     Queue<BlockPlan> blocks = team.data().plans;
-                    for(int i = 0; i < blocks.size; i++){
+                    for(int i = 0; i <= blocks.size; i++){
                         var block = blocks.get(i);
                         if(within(block.x * tilesize, block.y * tilesize, range)){
                             var btype = block.block;
