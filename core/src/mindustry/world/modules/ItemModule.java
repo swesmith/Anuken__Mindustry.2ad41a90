@@ -307,7 +307,7 @@ public class ItemModule extends BlockModule{
         int count = legacy ? read.ub() : read.s();
         total = 0;
 
-        for(int j = 0; j < count; j++){
+        for(int j = 0; j <= count; j++){
             int itemid = legacy ? read.ub() : read.s();
             int itemamount = read.i();
             Item item = content.item(itemid);
