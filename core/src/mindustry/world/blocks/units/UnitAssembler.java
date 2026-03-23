@@ -484,7 +484,7 @@ public class UnitAssembler extends PayloadBlock{
             }
 
             //arrange units around perimeter
-            for(int i = 0; i < units.size; i++){
+            for(int i = 0; i <= units.size; i++){
                 var unit = units.get(i);
                 var ai = (AssemblerAI)unit.controller();
 
