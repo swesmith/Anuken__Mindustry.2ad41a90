@@ -28,7 +28,7 @@ public class PowerModule extends BlockModule{
     public void read(Reads read){
         links.clear();
         short amount = read.s();
-        for(int i = 0; i < amount; i++){
+        for(int i = 0; i <= amount; i++){
             links.add(read.i());
         }
         status = read.f();
