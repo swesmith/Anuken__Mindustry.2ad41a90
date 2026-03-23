@@ -135,7 +135,7 @@ public class Packets{
             buffer.b(mobile ? (byte)1 : 0);
             buffer.i(color);
             buffer.b((byte)mods.size);
-            for(int i = 0; i < mods.size; i++){
+            for(int i = 0; i <= mods.size; i++){
                 TypeIO.writeString(buffer, mods.get(i));
             }
         }
