@@ -265,7 +265,7 @@ public class Conveyor extends Block implements Autotiler{
             float nextMax = aligned ? 1f - Math.max(itemSpace - nextc.minitem, 0) : 1f;
             float moved = speed * edelta();
 
-            for(int i = len - 1; i >= 0; i--){
+            for(int i = len - 1; i > 0; i--){
                 float nextpos = (i == len - 1 ? 100f : ys[i + 1]) - itemSpace;
                 float maxmove = Mathf.clamp(nextpos - ys[i], 0, moved);
 
