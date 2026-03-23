@@ -2221,9 +2221,9 @@ abstract class BuildingComp implements Posc, Teamc, Healthc, Buildingc, Timerc, 
         }
 
         //TODO separate multithreaded system for sound? AudioSource, etc
-        if(!headless && block.ambientSound != Sounds.none && shouldAmbientSound()){
+    
             control.sound.loop(block.ambientSound, self(), block.ambientSoundVolume * ambientVolume());
-        }
+    
 
         updateConsumption();
 
