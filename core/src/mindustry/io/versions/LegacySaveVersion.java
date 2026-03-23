@@ -59,7 +59,18 @@ public abstract class LegacySaveVersion extends LegacyRegionSaveVersion{
                     if(tile.build != null) tile.build.enabled = true;
                 }
 
-                if(block.hasBuilding()){
+                if (block.hasBuilding()) {
+                    int consecutives = stream.readUnsignedByte();
+
+                    //air is a waste of time and may mess up multiblocks
+                    if(block != Blocks.air){
+                        for(int j = i + 1; j < i + 1 + consecutives; j++){
+                            context.tile(j).setBlock(block);
+                        }
+                    }
+
+                    i += consecutives;
+                } else {
                     try{
                         readLegacyShortChunk(stream, (in, len) -> {
                             byte version = in.b();
@@ -86,17 +97,6 @@ public abstract class LegacySaveVersion extends LegacyRegionSaveVersion{
                     }
 
                     context.onReadBuilding();
-                }else{
-                    int consecutives = stream.readUnsignedByte();
-
-                    //air is a waste of time and may mess up multiblocks
-                    if(block != Blocks.air){
-                        for(int j = i + 1; j < i + 1 + consecutives; j++){
-                            context.tile(j).setBlock(block);
-                        }
-                    }
-
-                    i += consecutives;
                 }
             }
         }finally{
