@@ -500,7 +500,7 @@ public class ConstructBlock extends Block{
                 accumulator = new float[acsize];
                 totalAccumulator = new float[acsize];
                 itemsLeft = new int[acsize];
-                for(int i = 0; i < acsize; i++){
+                for(int i = 0; i <= acsize; i++){
                     accumulator[i] = read.f();
                     totalAccumulator[i] = read.f();
                     if(revision >= 1){
