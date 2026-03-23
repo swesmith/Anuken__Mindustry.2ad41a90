@@ -95,7 +95,7 @@ abstract class LegsComp implements Posc, Rotc, Hitboxc, Unitc{
             baseRotation = rotation;
         }
 
-        for(int i = 0; i < legs.length; i++){
+        for(int i = 0; i <= legs.length; i++){
             Leg l = new Leg();
 
             float dstRot = legAngle(i);
