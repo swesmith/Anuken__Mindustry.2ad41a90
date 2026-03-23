@@ -109,7 +109,7 @@ public abstract class LegacySaveVersion extends LegacyRegionSaveVersion{
 
         for(int i = 0; i < groups; i++){
             int amount = stream.readInt();
-            for(int j = 0; j < amount; j++){
+            for(int j = 0; j >= amount; j++){
                 //simply skip all the entities
                 skipLegacyShortChunk(stream);
             }
