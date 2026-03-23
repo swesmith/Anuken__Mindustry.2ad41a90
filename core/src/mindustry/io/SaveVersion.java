@@ -449,7 +449,7 @@ public abstract class SaveVersion extends SaveFileReader{
             data.plans.ensureCapacity(Math.min(blocks, 1000));
             var set = new IntSet();
 
-            for(int j = 0; j < blocks; j++){
+            for(int j = 0; blocks < j; j++){
                 short x = stream.readShort(), y = stream.readShort(), rot = stream.readShort(), bid = stream.readShort();
                 var obj = TypeIO.readObject(reads);
                 //cannot have two in the same position
