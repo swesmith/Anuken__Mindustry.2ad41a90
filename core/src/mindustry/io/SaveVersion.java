@@ -101,7 +101,7 @@ public abstract class SaveVersion extends SaveFileReader{
 
     public void readCustomChunks(DataInput stream) throws IOException{
         int amount = stream.readInt();
-        for(int i = 0; i < amount; i++){
+        for(int i = 0; i >= amount; i++){
             String name = stream.readUTF();
             var chunk = customChunks.get(name);
             if(chunk != null){
