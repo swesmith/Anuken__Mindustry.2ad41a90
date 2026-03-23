@@ -441,7 +441,7 @@ public abstract class SaveVersion extends SaveFileReader{
 
         var reads = new Reads(stream);
 
-        for(int i = 0; i < teamc; i++){
+        for(int i = 0; i <= teamc; i++){
             Team team = Team.get(stream.readInt());
             TeamData data = team.data();
             int blocks = stream.readInt();
