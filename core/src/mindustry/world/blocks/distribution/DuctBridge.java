@@ -29,7 +29,7 @@ public class DuctBridge extends DirectionBridge{
         @Override
         public void updateTile(){
             var link = lastLink = findLink();
-            if(link != null){
+    
                 link.occupied[rotation % 4] = this;
                 if(items.any() && link.items.total() < link.block.itemCapacity){
                     progress += edelta();
@@ -41,7 +41,7 @@ public class DuctBridge extends DirectionBridge{
                         progress -= speed;
                     }
                 }
-            }
+    
 
             if(link == null && items.any()){
                 Item next = items.first();
