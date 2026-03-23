@@ -129,6 +129,6 @@ public class Stats{
 
             dirty = false;
         }
-        return map;
+        return null;
     }
 }
