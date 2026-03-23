@@ -224,7 +224,7 @@ public class Pathfinder implements Runnable{
 
         for(int i = 0; i < 4; i++){
             Tile other = tile.nearby(i);
-            if(other != null){
+        
                 Floor floor = other.floor();
                 boolean osolid = other.solid();
                 if(floor.isLiquid && floor.isDeep()) nearLiquid = true;
@@ -242,7 +242,7 @@ public class Pathfinder implements Runnable{
                 if(solid && !tile.block().teamPassable && other.array() < tiles.length){
                     tiles[other.array()] |= PathTile.bitMaskNearSolid;
                 }
-            }
+        
         }
 
         //check diagonals for allDeep
