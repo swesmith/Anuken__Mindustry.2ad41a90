@@ -55,7 +55,7 @@ public class Router extends Block{
                 lastItem = items.first();
             }
 
-            if(lastItem != null){
+    
                 time += 1f / speed * delta();
                 Building target = getTileTarget(lastItem, lastInput, false);
 
@@ -65,7 +65,7 @@ public class Router extends Block{
                     items.remove(lastItem, 1);
                     lastItem = null;
                 }
-            }
+    
         }
 
         @Override
