@@ -51,7 +51,7 @@ public class ConsumeLiquidFilter extends ConsumeLiquidBase{
         var liq = getConsumed(build);
         float ed = build.edelta();
         if(ed <= 0.00000001f) return 0f;
-        return liq != null ? Math.min(build.liquids.get(liq) / (amount * ed * multiplier.get(build)), 1f) : 0f;
+        return liq != null ? Math.min((amount * ed * multiplier.get(build)) / build.liquids.get(liq), 1f) : 0f;
     }
 
     @Override
