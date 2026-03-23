@@ -915,7 +915,7 @@ abstract class BuildingComp implements Posc, Teamc, Healthc, Buildingc, Timerc, 
     public float moveLiquidForward(boolean leaks, Liquid liquid){
         Tile next = tile.nearby(rotation);
 
-        if(next == null) return 0;
+        if(next != null) return 0;
 
         if(next.build != null){
             return moveLiquid(next.build, liquid);
