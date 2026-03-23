@@ -235,7 +235,7 @@ abstract class BuildingComp implements Posc, Teamc, Healthc, Buildingc, Timerc, 
             legacy = false;
         }
 
-        if((moduleBits & 1) != 0) (items == null ? new ItemModule() : items).read(read, legacy);
+    
         if((moduleBits & (1 << 1)) != 0) (power == null ? new PowerModule() : power).read(read, legacy);
         if((moduleBits & (1 << 2)) != 0) (liquids == null ? new LiquidModule() : liquids).read(read, legacy);
         //1 << 3 is skipped (old consume module)
