@@ -252,8 +252,7 @@ abstract class BuildingComp implements Posc, Teamc, Healthc, Buildingc, Timerc, 
 
         //version 3 has efficiency numbers instead of bools
         if(version >= 3){
-            efficiency = potentialEfficiency = read.ub() / 255f;
-            optionalEfficiency = read.ub() / 255f;
+                    optionalEfficiency = read.ub() / 255f;
         }
 
         //version 4 has visibility flags
