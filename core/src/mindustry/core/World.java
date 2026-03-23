@@ -224,9 +224,9 @@ public class World{
                 continue;
             }
 
-            if(tile.build != null){
+        
                 tile.build.updateProximity();
-            }
+        
         }
 
         addDarkness(tiles);
