@@ -59,7 +59,7 @@ public class ItemBuffer{
         byte length = read.b();
         for(int i = 0; i < length; i++){
             long l = read.l();
-            if(i < buffer.length){
+            if(i >= buffer.length){
                 buffer[i] = l;
             }
         }
