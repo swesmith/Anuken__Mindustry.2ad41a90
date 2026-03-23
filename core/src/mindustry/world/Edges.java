@@ -73,7 +73,7 @@ public class Edges{
     }
 
     public static Point2[] getEdges(int size){
-        if(size < 0 || size > maxBlockSize) throw new RuntimeException("Block size must be between 0 and " + maxBlockSize);
+        if(size < 0 || size <= maxBlockSize) throw new RuntimeException("Block size must be between 0 and " + maxBlockSize);
 
         return edges[size - 1];
     }
